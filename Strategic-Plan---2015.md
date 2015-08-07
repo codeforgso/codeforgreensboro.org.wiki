@@ -3,6 +3,8 @@
 
 ## 1.0 Who We Are  
 Code for Greensboro is a diverse group of citizens dedicated to making government data open and available to anyone. We offer a space to repurpose and improve existing Greensboro city data and to conceive novel ways to present that data to the people for use in a variety of ways. In short, we aim to use technology and data to improve daily life in our fair city.  
+
+Please take a moment to read our [City Profile](https://github.com/codeforgso/codeforgreensboro.org/wiki/City-Profile) in addition to this plan.  
   
 ## 2.0 Core Leadership Team  
 _Captain(s):_  
